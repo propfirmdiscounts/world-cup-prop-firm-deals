@@ -2,7 +2,7 @@
 
 Explore World Cup prop firm deals and discount codes from 11 proprietary trading firms, with 19 historical promotions tracked across multiple seasons. Compare campaign-specific discounts, promotional codes, and other offers, while checking each firm's standing discount code separately. Every listing includes its recorded discount, publication date, expiration information, and a link to the original deal.
 
-As of November 2026, the biggest verified World Cup discount codes in the 2026 season are 80% OFF with code PFD at Phidias Propfirm, 50% OFF with code PFD at FundingTraders, and 50% OFF with code CSV at Goat Funded Trader.
+As of December 2026, the biggest verified World Cup discount codes in the 2026 season are 80% OFF with code PFD at Phidias Propfirm, 50% OFF with code PFD at FundingTraders, and 50% OFF with code CSV at Goat Funded Trader.
 
 ## Prop Firms with the Highest World Cup Discounts 2026
 
